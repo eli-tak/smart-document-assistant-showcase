@@ -6,6 +6,8 @@
 
 ![demo](screenshots/demo.gif)
 
+**Want to try the demo?** Please [request it on the website](https://elhamtak.com/en/#contact).
+
 ## What it does
 
 - 💬 **Answers with citations (RAG).** Hybrid keyword + semantic search, and every sentence names its source.
@@ -52,6 +54,8 @@ Excel / Word / PDF / scans ──► extract + OCR ──► SQLite (rows, chunk
 ## فارسی
 
 **دستیار هوش مصنوعی برای کسی که تعداد زیادی فایل کاری دارد.** فایل‌های اکسل، قرارداد، پیش‌فاکتور و فاکتور را، به فارسی، انگلیسی یا چینی، به آن بدهید و سؤالتان را ساده بپرسید. کنار هر جواب منبع دقیقش آمده است: فایل، صفحه، شیت و ردیف اکسل.
+
+**برای دیدن نسخهٔ نمایشی، [از سایت درخواست بدهید](https://elhamtak.com/#contact).**
 
 - **جواب با ذکر منبع** برای هر جمله
 - **عدد دقیق:** جمع‌ها و فهرست‌ها را خود برنامه از داده حساب می‌کند، نه هوش مصنوعی
