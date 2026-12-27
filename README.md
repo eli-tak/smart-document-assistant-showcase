@@ -11,22 +11,23 @@
 - 💬 **Answers with citations (RAG).** Hybrid keyword + semantic search, and every sentence names its source.
 - ✅ **Exact numbers, not guesses.** Totals and lists such as "items not fully delivered" are computed from every Excel row, not by the AI.
 - ⚠️ **Finds discrepancies.** Wrong totals, wrong VAT, over-delivery, overpayment, duplicate rows, one supplier spelled two ways, changes since the last version of a file, and contract vs. proforma mismatches.
-- 📊 **Dashboard** with filters and Excel export.
+- 📊 **Purchase summary** with charts, filters and Excel export.
+- 🚚 **Order follow-up:** which orders are not delivered, partly delivered or do not match the contract.
 - 📑 **PowerPoint export** with right-to-left Persian slides and editable charts.
 - 🌐 **Persian first.** Right-to-left UI, Jalali dates, and OCR for scanned files in Persian, English and Chinese.
 - 🔒 **Private when it matters.** It runs fully offline with a free local model (Ollama), or uses any cloud LLM API (OpenAI-compatible services or Claude). Without any LLM it still searches, cites sources, computes exact lists and finds discrepancies.
 
 ## Screenshots
 
-| Ask a question | Dashboard |
+| Ask a question | Purchase summary |
 |---|---|
 | ![](screenshots/01-assistant.png) | ![](screenshots/02-dashboard.png) |
 | **Charts** | **Discrepancies** |
 | ![](screenshots/03-dashboard-charts.png) | ![](screenshots/04-issues.png) |
 | **Answer with sources** | **Exact list + sources** |
 | ![](screenshots/07-chat-answer.png) | ![](screenshots/06-exact-list-and-sources.png) |
-| **PowerPoint report** | |
-| ![](screenshots/05-presentation.png) | |
+| **Order follow-up** | **PowerPoint report** |
+| ![](screenshots/08-follow-up.png) | ![](screenshots/05-presentation.png) |
 
 ## How it works
 
@@ -55,7 +56,7 @@ Excel / Word / PDF / scans ──► extract + OCR ──► SQLite (rows, chunk
 - **جواب با ذکر منبع** برای هر جمله
 - **عدد دقیق:** جمع‌ها و فهرست‌ها را خود برنامه از داده حساب می‌کند، نه هوش مصنوعی
 - **فهرست مغایرت‌ها:** مبلغ اشتباه، تحویل یا پرداخت بیش از قرارداد، ردیف تکراری، و اختلاف قرارداد با پیش‌فاکتور
-- **داشبورد و نمودار** و **ساخت پاورپوینت فارسی**
+- **خلاصهٔ خرید و نمودار**، **پیگیری سفارش‌ها** و **ساخت پاورپوینت فارسی**
 - **کاملاً فارسی و راست‌چین**، با خواندن اسکن و عکس
 - اجرای **کاملاً آفلاین** با مدل رایگان محلی، یا اتصال به API مدل‌های ابری
 
