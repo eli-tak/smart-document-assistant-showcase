@@ -43,7 +43,7 @@ Excel / Word / PDF / scans ──► extract + OCR ──► SQLite (rows, chunk
 
 **Built with:** Python · Streamlit · SQLite · hybrid RAG (BM25 + embeddings) · Ollama / OpenAI-compatible APIs · Tesseract OCR · python-pptx
 
-**Source code:** the full application is private. If you would like it for your company or team (setup on your own files, offline install, training), please get in touch through my GitHub profile.
+**Source code:** the full application is private. If you would like it for your company or team (setup on your own files, offline install, training), please [get in touch through the website](https://elhamtak.com/en/#contact).
 
 > All companies, people and numbers in the sample files are fictional.
 
@@ -64,7 +64,7 @@ Excel / Word / PDF / scans ──► extract + OCR ──► SQLite (rows, chunk
 - **کاملاً فارسی و راست‌چین**، با خواندن اسکن و عکس
 - اجرای **کاملاً آفلاین** با مدل رایگان محلی، یا اتصال به API مدل‌های ابری
 
-**کد برنامه:** نسخهٔ کامل خصوصی است. اگر برای شرکت یا تیم خودتان می‌خواهید (راه‌اندازی روی فایل‌های خودتان، نصب آفلاین، آموزش)، از طریق پروفایل گیت‌هاب با من در تماس باشید.
+**کد برنامه:** نسخهٔ کامل خصوصی است. اگر برای شرکت یا تیم خودتان می‌خواهید (راه‌اندازی روی فایل‌های خودتان، نصب آفلاین، آموزش)، [از طریق سایت پیام بدهید](https://elhamtak.com/#contact).
 
 </div>
 
